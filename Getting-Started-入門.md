@@ -1,10 +1,7 @@
-Your First (simple) API
-
-Let's start with the simplest thing possible. We will expose some tables directly for reading and writing by anyone.
-
-Start by making a database
-
+首先创建数据库
+```
 createdb demo1
+```
 
 We'll set it up with a film example (courtesy of Jonathan Harrington). Copy the following into your clipboard:
 
